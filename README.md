@@ -17,10 +17,10 @@ zippto-night-owl/
     ├── experiment_assignment.csv
     ├── cost_rider_by_hour.csv
 
-Install dependencies:
+##Install dependencies:
 pip install -r requirements.txt
 
-Run the Streamlit dashboard:
+##Run the Streamlit dashboard:
 streamlit run app.py
 
 ## Computed Answers to the 12 Business Questions (from Uploaded Dataset)
