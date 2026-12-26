@@ -3,8 +3,6 @@ An end-to-end analytics pipeline, DuckDB SQL engine, statistical A/B test readou
 This repository fulfills all mandatory requirements (M1–M7) and bonus features from the project brief using ~300,000+ raw orders over 16 weeks, a mixed-format cost sheet, and a randomized free-delivery experiment across 4 cities (Bengaluru, Mumbai, Gurugram, and Hyderabad).
 
 ---
----
----
 ## Project Structure
 
 ```
@@ -53,26 +51,27 @@ streamlit run app.py
 ---
 
 ##  Requirements Covered (M1–M7)
-### **M1 — Data Quality Audit: 
+### M1 — Data Quality Audit: 
 Counts and fixes for mixed UTC (legacy_pos, trailing Z) vs IST timestamps, duplicate order_id rows, inconsistent city spellings (Bombay, Bangalore, BLR, Gurgaon, Hyd), negative GMV refund rows (*-R suffix), test orders (is_test == True), and non-delivered rows.
 
-### **M2 — Unit Economics: 
+### M2 — Unit Economics: 
 Net revenue (22% × (GMV − discount) + delivery fee) minus hourly rider cost (cost_rider_by_hour.csv), packaging (₹7/order), and allocated night store cost (₹2,300/store-night across all 16 night-enabled stores × 56 nights = ₹2,060,800).
 
-## **M3 — The 12 Business Questions:
+## M3 — The 12 Business Questions:
 Verified DuckDB SQL queries and answers rendered in expandable cards.
 
-### **M4 — Experiment Readout:
+### M4 — Experiment Readout:
 Sample Ratio Mismatch (SRM) check, conversion, orders/user, GMV/user, and margin/user with 95% confidence intervals, p-values, and weekly novelty effect plot.
 
-### **M5 — Interactive Dashboard: 
+### M5 — Interactive Dashboard: 
 Filterable by city, hour band, week start, and experiment group with KPI cards, trend charts, and drill-down table.
 
-### **M6 — 1-Page CFO Memo: 
+### M6 — 1-Page CFO Memo: 
 Clear recommendation backed by unit economics, experiment lift, and repeat-rate evidence plus key risks.
 
-### **M7 — AI Judgment:
+### M7 — AI Judgment:
 Notes on where AI accelerated work, how outputs were verified, and one real bug caught and corrected.
+---
 
 ##  Live Deployment
 
@@ -81,6 +80,7 @@ Notes on where AI accelerated work, how outputs were verified, and one real bug 
 
 
 🔗 **GitHub Repository**
+   https://github.com/tirthabrata0407-cloud/Zippto-Night-Owl.git
 
 
 
