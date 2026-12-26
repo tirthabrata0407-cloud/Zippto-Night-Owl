@@ -2,8 +2,12 @@
 An end-to-end analytics pipeline, DuckDB SQL engine, statistical A/B test readout, and interactive Streamlit dashboard built to answer one core business question for Zippto.
 This repository fulfills all mandatory requirements (M1–M7) and bonus features from the project brief using ~300,000+ raw orders over 16 weeks, a mixed-format cost sheet, and a randomized free-delivery experiment across 4 cities (Bengaluru, Mumbai, Gurugram, and Hyderabad).
 
-Project Structure
+---
+---
+---
+## Project Structure
 
+```
 zippto-night-owl/
 ├── app.py                # Interactive Streamlit dashboard (M1–M7 + Bonus tabs)
 ├── pipeline.py           # Data ingestion, M1 cleaning audit, M2 unit economics & DuckDB prep
@@ -17,12 +21,18 @@ zippto-night-owl/
     ├── experiment_assignment.csv
     ├── cost_rider_by_hour.csv
 
-##Install dependencies:
+```
+---
+
+##  Install dependencies:
+```
 pip install -r requirements.txt
+```
 
-##Run the Streamlit dashboard:
+##  Run the Streamlit dashboard:
+```
 streamlit run app.py
-
+```
 ## Computed Answers to the 12 Business Questions (from Uploaded Dataset)
 
 | # | Question | Verified Answer |
@@ -40,17 +50,37 @@ streamlit run app.py
 | **11** | Raw rows with timestamps in UTC (`Z`) | **102,224** |
 | **12** | Experiment: night orders per assigned user & % lift | **Control:** 0.6501 (13,589 / 20,902)<br>**Free Delivery:** 0.7467 (15,754 / 21,098)<br>**Lift:** +14.85% |
 
-Requirements Covered (M1–M7)
-M1 — Data Quality Audit: Counts and fixes for mixed UTC (legacy_pos, trailing Z) vs IST timestamps, duplicate order_id rows, inconsistent city spellings (Bombay, Bangalore, BLR, Gurgaon, Hyd), negative GMV refund rows (*-R suffix), test orders (is_test == True), and non-delivered rows.
+---
 
-M2 — Unit Economics: Net revenue (22% × (GMV − discount) + delivery fee) minus hourly rider cost (cost_rider_by_hour.csv), packaging (₹7/order), and allocated night store cost (₹2,300/store-night across all 16 night-enabled stores × 56 nights = ₹2,060,800).
+##  Requirements Covered (M1–M7)
+### **M1 — Data Quality Audit: 
+Counts and fixes for mixed UTC (legacy_pos, trailing Z) vs IST timestamps, duplicate order_id rows, inconsistent city spellings (Bombay, Bangalore, BLR, Gurgaon, Hyd), negative GMV refund rows (*-R suffix), test orders (is_test == True), and non-delivered rows.
 
-M3 — The 12 Business Questions: Verified DuckDB SQL queries and answers rendered in expandable cards.
+### **M2 — Unit Economics: 
+Net revenue (22% × (GMV − discount) + delivery fee) minus hourly rider cost (cost_rider_by_hour.csv), packaging (₹7/order), and allocated night store cost (₹2,300/store-night across all 16 night-enabled stores × 56 nights = ₹2,060,800).
 
-M4 — Experiment Readout: Sample Ratio Mismatch (SRM) check, conversion, orders/user, GMV/user, and margin/user with 95% confidence intervals, p-values, and weekly novelty effect plot.
+## **M3 — The 12 Business Questions:
+Verified DuckDB SQL queries and answers rendered in expandable cards.
 
-M5 — Interactive Dashboard: Filterable by city, hour band, week start, and experiment group with KPI cards, trend charts, and drill-down table.
+### **M4 — Experiment Readout:
+Sample Ratio Mismatch (SRM) check, conversion, orders/user, GMV/user, and margin/user with 95% confidence intervals, p-values, and weekly novelty effect plot.
 
-M6 — 1-Page CFO Memo: Clear recommendation backed by unit economics, experiment lift, and repeat-rate evidence plus key risks.
+### **M5 — Interactive Dashboard: 
+Filterable by city, hour band, week start, and experiment group with KPI cards, trend charts, and drill-down table.
 
-M7 — AI Judgment: Notes on where AI accelerated work, how outputs were verified, and one real bug caught and corrected.
+### **M6 — 1-Page CFO Memo: 
+Clear recommendation backed by unit economics, experiment lift, and repeat-rate evidence plus key risks.
+
+### **M7 — AI Judgment:
+Notes on where AI accelerated work, how outputs were verified, and one real bug caught and corrected.
+
+##  Live Deployment
+
+🔗 **Streamlit App**
+
+
+
+🔗 **GitHub Repository**
+
+
+
