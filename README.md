@@ -83,4 +83,12 @@ Notes on where AI accelerated work, how outputs were verified, and one real bug 
    https://github.com/tirthabrata0407-cloud/Zippto-Night-Owl.git
 
 
+## 👨‍💻 Author
+
+**Tirtha Brata Das**
+
+Data Science and Machine Learning enthusiast with expertise in building end-to-end analytics solutions and production-grade applications.
+
+- 📧 **Email:** tirthabrata0407@gmail.com
+- 🔗 **GitHub:** https://github.com/tirthabrata0407-cloud
 
