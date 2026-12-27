@@ -76,7 +76,7 @@ Notes on where AI accelerated work, how outputs were verified, and one real bug 
 ##  Live Deployment
 
 🔗 **Streamlit App**
-
+https://zippto-night-owl-qgfxgfbxlqy6vg6ufeuo4r.streamlit.app/
 
 
 🔗 **GitHub Repository**
